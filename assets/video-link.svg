@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="96" height="40" viewBox="0 0 96 40" role="img" aria-labelledby="title" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#fff">
+  <title id="title">Watch the 36-second teaser</title>
+<rect x=".5" y=".5" width="95" height="39" rx="9" fill="#087550" stroke="#248862"/>
+  <g transform="translate(11 9) scale(.9)" color="#fff" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="12" cy="12" r="9.2"/><path stroke="none" fill="currentColor" d="M10 7.8v8.4l6.8-4.2z"/></g>
+  <text x="38" y="25" font-weight="600" font-size="14" fill="#fff" >Video</text>
+</svg>

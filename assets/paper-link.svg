@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="96" height="40" viewBox="0 0 96 40" role="img" aria-labelledby="title" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#10212a">
+  <title id="title">Read the paper on arXiv</title>
+<rect x=".5" y=".5" width="95" height="39" rx="9" fill="#185cbc" stroke="#397bd7"/>
+  <g transform="translate(11 9) scale(.9)" color="#fff" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h4"/></g>
+  <text x="38" y="25" font-weight="600" font-size="14" fill="#fff" >Paper</text>
+</svg>

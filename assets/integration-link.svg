@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380" height="136" viewBox="0 0 380 136" role="img" aria-labelledby="title" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#10212a">
+  <title id="title">Robot integration</title>
+<rect x=".5" y=".5" width="379" height="135" rx="12" fill="#102746" stroke="#2f5180"/>
+ <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" color="#89befd" transform="translate(19 21)"><path d="M3 5q5-2 9 1 4-3 9-1v15q-5-2-9 1-4-3-9-1zM12 6v15"/></g>
+ <text x="54" y="40" font-weight="600" font-size="20" fill="white" >Robot integration</text>
+ <path d="M340 42l17-17m-14 0h14v14" fill="none" stroke="#89befd" stroke-width="2"/>
+ <text x="21" y="79" font-weight="400" font-size="16" fill="#d3e4f9" >Connect the arm and cameras, calibrate</text>
+ <text x="21" y="103" font-weight="400" font-size="16" fill="#d3e4f9" >each phase and tune contact control.</text>
+</svg>

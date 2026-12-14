@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="125" height="40" viewBox="0 0 125 40" role="img" aria-labelledby="title" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#10212a">
+  <title id="title">Run the demo</title>
+<rect x=".5" y=".5" width="124" height="39" rx="9" fill="#18283f" stroke="#465972"/>
+  <g transform="translate(11 9) scale(.9)" color="#fff" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></g>
+  <text x="38" y="25" font-weight="600" font-size="14" fill="#fff" >Quick start</text>
+</svg>

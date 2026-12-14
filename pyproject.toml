@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-insert"
+version = "0.1.0"
+description = "Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+
+[project.urls]
+Repository = "https://github.com/dexmal/Auto-Insert"
+Paper = "https://arxiv.org/abs/2612.22108"
+
+[tool.setuptools]
+py-modules = ["main", "rollout"]
+
+[tool.setuptools.packages.find]
+include = ["pick*", "place*", "experiments*"]
